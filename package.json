@@ -1,0 +1,19 @@
+{
+  "name": "cf_ai_edge-meeting-copilot",
+  "version": "1.0.0",
+  "description": "Cloudflare Workers AI meeting copilot",
+  "main": "src/worker.ts",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241218.0",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.45.3"
+  },
+  "dependencies": {
+    "agents": "^0.2.20"
+  }
+}
